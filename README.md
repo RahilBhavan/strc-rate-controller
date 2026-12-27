@@ -125,3 +125,7 @@ The snapshot contains 385 attributed response bodies, including SEC filings, Str
 [MIT](LICENSE). The license covers this project's code only. Third-party source documents and data keep their owners' rights.
 
 Part of [Rahil Bhavan's projects](https://github.com/RahilBhavan).
+
+## December filing update
+
+After restoring the snapshot, run `python -m strc.resets` for the updated announcements through January 2027 record dates. The [filed notices](provenance/daily-notices.json) extend the historical series without refitting it. The November daily regime replaces the overlapping semi-monthly window. No dated October forward forecast was found in the frozen results. The command uses the October hold baseline retrospectively, and reports signed errors in basis points. It cannot establish prospective accuracy.
